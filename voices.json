@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source": "https://huggingface.co/rhasspy/piper-voices",
+  "voices": {
+    "es_AR-daniela-high": {
+      "display_name": "Daniela (Argentina)",
+      "language": "Español argentino (es_AR)",
+      "quality": "high",
+      "license": "MIT",
+      "model_url": "https://huggingface.co/rhasspy/piper-voices/resolve/375a0fe/es/es_AR/daniela/high/es_AR-daniela-high.onnx",
+      "config_url": "https://huggingface.co/rhasspy/piper-voices/resolve/375a0fe/es/es_AR/daniela/high/es_AR-daniela-high.onnx.json",
+      "sha256": "7ceb1fc0dab349418c5b54a639ae9ee595212d7c9ea422220d8419163d5cc985",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_AR/daniela/high"
+    }
+  }
+}
